@@ -1,128 +1,41 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Huy+%F0%9F%91%8B;3rd+Year+IT+Student+%40+UIT;Full-Stack+Dev+in+Progress+%F0%9F%9A%80;React+%C2%B7+Node.js+%C2%B7+TypeScript" alt="Typing Animation" />
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=4000&pause=1000&color=8B949E&center=true&vCenter=true&width=520&lines=Building+stuff+one+commit+at+a+time+%E2%9A%A1;UIT+%E2%80%94+VNU-HCM+%F0%9F%8E%93;Always+learning%2C+always+shipping" alt="Subtitle" />
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-```ts
-const lpgiahuy = {
-  school: "University of Information Technology (UIT), VNU-HCM",
-  year: "3rd Year · Information Technology (Vietnam–Japan Program)",
-  focus: ["Full-Stack Development", "API Design", "System Design"],
-  currently: ["Next.js", "Spring Boot", "Advanced TypeScript"],
-  funFact: "I learn best by building real projects and breaking things along the way.",
-};
-```
-<div align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZm5haXllN3M0Y3RrczRrNG4xbWg4ejdsMDF3cmo3dWF3eTJzZWtlaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="400"/>
-  <br/>
-</div>
-
----
-
-## 🛠️ Tech Stack
-
-### 🌐 Frontend
-
-#### ⚛️ Core
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-#### 🎨 UI & Styling
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38BDF8?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Ant Design](https://img.shields.io/badge/AntDesign-0170FE?style=for-the-badge&logo=antdesign&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### ⚙️ Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
-#### 🧠 Architecture
-RESTful API Design · MVC Pattern · Clean Architecture
-
-#### 🔐 Auth & Security
-JWT · OAuth2 · RBAC · Password Hashing (bcrypt)
-
-### 🗄️ Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-
-#### 🔗 ORM / ODM
-
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
-![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white)
-
-### 🎨 Design
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
-
-### 🧰 Tools
-
-#### 🔧 Development
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-#### 🧪 API & Testing
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-
-### 🚀 DevOps & Deployment
-
-#### 📦 Infrastructure
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-
-#### ☁️ Deployment
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
-
-<!-- ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) -->
-
----
-
-### 🔄 Currently Learning
-
-```
-📦  TypeScript   →  Advanced patterns & decorators
-⚡  React        →  Client/Server architecture with Vite
-🌐  Next.js      →  App Router, SSR, SSG, Server Actions
-☕  Spring Boot  →  REST API, Spring Security, JPA/Hibernate
-```
-
----
-
-<div align="center">
-
-<!--### 🤝 Let's Connect
-
- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/YOUR_FB)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL) -->
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=lpgiahuy&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=4000&pause=1000&color=8B949E&center=true&vCenter=true&width=440&lines=Thanks+for+visiting!+%F0%9F%91%8B;Star+a+repo+if+it+helped+%E2%AD%90;Always+open+to+collaborate+%F0%9F%A4%9D" alt="Footer" />
-
-</div>
+<h1 align="center">Le Pham Gia Huy</h1>
+ 
+<p align="center">
+  Third-year IT student at UIT (VNU-HCM) · Aspiring Software Engineer<br/>
+  Backend development · API design · Cloud &amp; DevOps basics
+</p>
+<p align="center">
+  <a href="mailto:giahuy030706@gmail.com"><img src="https://img.shields.io/badge/Email-giahuy030706%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/lpgiahuy"><img src="https://img.shields.io/badge/GitHub-lpgiahuy-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+</p>
+ 
+## About
+ 
+I am a third-year Information Technology student (Vietnam–Japan Program) at the University of Information Technology, VNU-HCM. I build backend-focused applications end to end: API design, database design, containerization and deployment. I am looking for a **Software Engineer Intern** role (backend / infrastructure & platform), where I can build reliable systems and automate engineering workflows.
+ 
+- Building and running full-stack projects from schema design to deployment
+- Interested in RAG systems and AI-assisted developer tools
+## Tech Stack
+ 
+| Area | Technologies |
+|---|---|
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **Backend** | ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat-square&logo=tailwindcss&logoColor=white) ![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=flat-square&logo=antdesign&logoColor=white) |
+| **Databases** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
+| **AI** | RAG systems, LLM integration (Gemini), vector search (pgvector) |
+| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black) |
+ 
+## Achievements
+ 
+- **Special Award**, Naver AI Hackathon 2025
+- **Academic Encouragement Scholarship**, University of Information Technology, 2025
+- English: upper-intermediate · Japanese: JLPT N3
+## Contact
+ 
+Open to Software Engineer internship opportunities.
+ 
+- Email: [giahuy030706@gmail.com](mailto:giahuy030706@gmail.com)
+- GitHub: [github.com/lpgiahuy](https://github.com/lpgiahuy)
+ 
